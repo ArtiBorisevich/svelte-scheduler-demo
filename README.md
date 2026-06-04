@@ -17,15 +17,8 @@
 Clone the repository or download files.
 
 ```
-yarn
-yarn start
-```
-
-or
-
-```
 npm install
-npm run start
+npm run dev
 ```
 
 ## Useful links
